@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Surajit Dey — Personal Identity</title>
+    <meta
+      name="description"
+      content="Surajit Dey — Class XII (WBCHSE) student, programmer, developer, and coder exploring science, quantum physics, computers, neuroscience, philosophy, and mathematics."
+    />
+    <meta name="theme-color" content="#F4F1EB" />
+    <meta property="og:title" content="Surajit Dey — Personal Identity" />
+    <meta
+      property="og:description"
+      content="Programmer, developer, and coder. Class XII (WBCHSE) student exploring quantum physics, computers, neuroscience, philosophy, and mathematics."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('sd-theme');
+          if (saved === 'ink' || saved === 'paper') {
+            document.documentElement.setAttribute('data-theme', saved);
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', saved === 'ink' ? '#0B0B0A' : '#F4F1EB');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

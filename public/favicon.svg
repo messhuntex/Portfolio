@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" fill="#0B0B0A" />
+  <rect x="4" y="4" width="56" height="56" stroke="#F4F1EB" stroke-opacity="0.22" stroke-width="1" />
+  <text
+    x="14"
+    y="44"
+    fill="#F4F1EB"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-weight="800"
+    font-size="28"
+    letter-spacing="-1"
+  >S</text>
+  <text
+    x="32"
+    y="44"
+    fill="#F4F1EB"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-style="italic"
+    font-size="30"
+  >D</text>
+  <circle cx="52" cy="14" r="3" fill="#C83219" />
+</svg>
