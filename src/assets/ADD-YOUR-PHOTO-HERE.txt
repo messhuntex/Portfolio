@@ -1,0 +1,17 @@
+HOW TO ADD YOUR PORTRAIT PHOTO
+==============================
+
+1. Copy your photo into this exact folder (`src/assets/`).
+2. Rename it to one of:
+   - portrait.jpg
+   - portrait.jpeg
+   - portrait.png
+   - portrait.webp
+3. Run `npm run dev` (or redeploy to Vercel).
+
+Recommended aspect ratio: 3:4 (vertical portrait), at least 900x1200 px.
+The website automatically detects the file and displays it inside the
+FIG. 01 portrait frame — no code edits required.
+
+Alternatively, you can place a file inside `public/` (e.g. `public/portrait.jpg`)
+and set `portrait.fallbackUrl` to `'/portrait.jpg'` in `src/data/profile.js`.

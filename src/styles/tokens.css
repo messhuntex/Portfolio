@@ -1,0 +1,83 @@
+:root {
+  /* Font families */
+  --font-wide: 'Syne', 'Inter', system-ui, sans-serif;
+  --font-compressed: 'Big Shoulders Display', 'Arial Narrow', Impact, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', monospace;
+
+  /* Motion */
+  --ease-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-sharp: cubic-bezier(0.77, 0, 0.175, 1);
+  --dur-fast: 220ms;
+  --dur-med: 480ms;
+  --dur-slow: 820ms;
+
+  /* Layout */
+  --header-h: 58px;
+  --container-max: 1400px;
+  --gutter: clamp(1.25rem, 3.6vw, 3.5rem);
+
+  /* Runtime scroll CSS variables */
+  --scroll-progress: 0;
+  --hero-parallax: 0px;
+}
+
+/* Default: Archival Warm Paper */
+:root,
+[data-theme='paper'] {
+  color-scheme: light;
+  --bg: #f4f1eb;
+  --bg-glass: rgba(244, 241, 235, 0.84);
+  --bg-elevated: #eae5db;
+  --bg-hover: rgba(11, 11, 10, 0.035);
+  --ink: #0b0b0a;
+  --ink-soft: #292825;
+  --ink-muted: #58554e;
+  --rule: rgba(11, 11, 10, 0.14);
+  --rule-strong: rgba(11, 11, 10, 0.36);
+  --accent: #c43018;
+  --btn-bg: #0b0b0a;
+  --btn-ink: #f4f1eb;
+
+  /* Inverted obsidian closing band */
+  --invert-bg: #0b0b0a;
+  --invert-ink: #f4f1eb;
+  --invert-soft: #d7d3ca;
+  --invert-muted: #a6a298;
+  --invert-rule: rgba(244, 241, 235, 0.16);
+  --invert-rule-strong: rgba(244, 241, 235, 0.38);
+  --invert-hover: rgba(244, 241, 235, 0.045);
+  --invert-accent: #e84c32;
+
+  --grain-opacity: 0.028;
+}
+
+/* Alternate: Stark Obsidian Ink */
+[data-theme='ink'] {
+  color-scheme: dark;
+  --bg: #0b0b0a;
+  --bg-glass: rgba(11, 11, 10, 0.84);
+  --bg-elevated: #141412;
+  --bg-hover: rgba(244, 241, 235, 0.04);
+  --ink: #f4f1eb;
+  --ink-soft: #d7d3ca;
+  --ink-muted: #9f9b92;
+  --rule: rgba(244, 241, 235, 0.14);
+  --rule-strong: rgba(244, 241, 235, 0.34);
+  --accent: #e84c32;
+  --btn-bg: #f4f1eb;
+  --btn-ink: #0b0b0a;
+
+  /* Harmonious elevated obsidian closing band */
+  --invert-bg: #111110;
+  --invert-ink: #f4f1eb;
+  --invert-soft: #d7d3ca;
+  --invert-muted: #a6a298;
+  --invert-rule: rgba(244, 241, 235, 0.16);
+  --invert-rule-strong: rgba(244, 241, 235, 0.38);
+  --invert-hover: rgba(244, 241, 235, 0.05);
+  --invert-accent: #e84c32;
+
+  --grain-opacity: 0.036;
+}
